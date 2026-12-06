@@ -32,7 +32,7 @@ jobs:
       - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
       - name: Bump version
         id: bump
-        uses: callowayproject/bump-my-version@22dbc5c88dba0ce5552078b48278d96467264b6d # 1.8.1
+        uses: callowayproject/bump-my-version@46142280b086a2f8797543c2ba6753b8f0e3382a # 1.8.4
         env:
           BUMPVERSION_TAG: "true"
         with:
